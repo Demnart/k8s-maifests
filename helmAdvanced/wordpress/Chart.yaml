@@ -1,0 +1,14 @@
+apiVersion: v2
+name: wordpress
+description: Advanced Helm chart for deploying WordPress with customizable options and configurations.
+type: application
+version: 0.1.0
+appVersion: "7.15.0"
+maintainers:
+  - name: Artiom Rogov
+    email: insidia93@gmail.com
+dependencies:
+  - name: mysql
+    version: 14.0.3
+    repository: https://charts.bitnami.com/bitnami
+    condition: mysql.enabled
